@@ -1,0 +1,3 @@
+So, to use USB debugging, use a USB-C cable and plug your phone/tablet into your computer. Then, open a command prompt window in your ADB suite (if you don't have it, link [here](https://dl.google.com/android/repository/platform-tools-latest-windows.zip)), and type "adb devices". Now, on the phone/tablet, ALLOW ACCESS. Or confirm another warning. Once done, run the same command in command prompt again, and you should see:  
+"Attached devices:  
+<your phone/tablet's model number>      connected". Done! You can now use SLTPIF!
